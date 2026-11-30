@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EASE-Bot: Verified LLM Repair of Terraform and Kubernetes Misconfigurations"
+version: "0.1.2"
+date-released: "2026-11-09"
+url: "https://github.com/shohrabniaz/ease-bot"
+repository-code: "https://github.com/shohrabniaz/ease-bot"
+license: MIT
+type: software
+authors:
+  - family-names: Niaz
+    given-names: Shohrab Hossen
+    orcid: "https://orcid.org/0009-0003-3036-4382"
+    email: niaz@shohrabniaz.com
+    affiliation: "University of the Sunshine Coast"
+abstract: >-
+  A GitHub Action that proposes LLM fixes for Terraform and Kubernetes
+  misconfigurations only after they pass Checkov and Trivy, terraform validate
+  or kubeconform, and a structural intent check.
+keywords:
+  - infrastructure-as-code
+  - large language models
+  - DevSecOps
+  - Kubernetes
+  - Terraform
+preferred-citation:
+  type: software
+  title: "EASE-Bot: Verified LLM Repair of Terraform and Kubernetes Misconfigurations"
+  version: "0.1.2"
+  date-released: "2026-11-09"
+  url: "https://github.com/shohrabniaz/ease-bot"
+  authors:
+    - family-names: Niaz
+      given-names: Shohrab Hossen
+      orcid: "https://orcid.org/0009-0003-3036-4382"
