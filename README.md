@@ -162,3 +162,5 @@ CKV2_K8S_6, AWS-0027, AWS-0089, AWS-0132, KSV-0125`). Override with `defer-check
 ## Licence
 
 MIT © 2026 Shohrab Hossen Niaz
+
+Research and related work: https://www.shohrabniaz.com/research/
